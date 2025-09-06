@@ -1,0 +1,91 @@
+[
+  {
+    "id": "AAO-1",
+    "title": "User cannot reset password",
+    "status": "in_progress",
+    "assignee": "Asha",
+    "labels": [
+      "backend",
+      "critical"
+    ],
+    "story_points": 5,
+    "age_days": 3,
+    "risk": 3,
+    "value": 8,
+    "dependencies": []
+  },
+  {
+    "id": "AAO-2",
+    "title": "Add CSV export",
+    "status": "done",
+    "assignee": "Ravi",
+    "labels": [
+      "frontend"
+    ],
+    "story_points": 3,
+    "sprint": "S-10",
+    "age_days": 1,
+    "risk": 2,
+    "value": 6,
+    "dependencies": []
+  },
+  {
+    "id": "AAO-3",
+    "title": "Improve analytics charts",
+    "status": "todo",
+    "assignee": "Ravi",
+    "labels": [
+      "frontend"
+    ],
+    "story_points": 3,
+    "age_days": 2,
+    "risk": 2,
+    "value": 7,
+    "dependencies": [
+      "AAO-2"
+    ]
+  },
+  {
+    "id": "AAO-4",
+    "title": "Payments webhook timeout",
+    "status": "blocked",
+    "assignee": "Priya",
+    "labels": [
+      "backend",
+      "critical"
+    ],
+    "story_points": 8,
+    "age_days": 5,
+    "risk": 4,
+    "value": 9,
+    "dependencies": []
+  },
+  {
+    "id": "AAO-5",
+    "title": "Refactor OAuth flow",
+    "status": "in_progress",
+    "assignee": "Asha",
+    "labels": [
+      "backend"
+    ],
+    "story_points": 5,
+    "age_days": 8,
+    "risk": 3,
+    "value": 7,
+    "dependencies": []
+  },
+  {
+    "id": "AAO-6",
+    "title": "Docs: onboarding guide",
+    "status": "todo",
+    "assignee": "Priya",
+    "labels": [
+      "chore"
+    ],
+    "story_points": 2,
+    "age_days": 1,
+    "risk": 1,
+    "value": 3,
+    "dependencies": []
+  }
+]

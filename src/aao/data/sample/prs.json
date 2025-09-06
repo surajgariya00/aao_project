@@ -1,0 +1,23 @@
+[
+  {
+    "id": "PR-11",
+    "title": "Add CSV export",
+    "issue_id": "AAO-2",
+    "status": "merged",
+    "age_days": 0
+  },
+  {
+    "id": "PR-12",
+    "title": "OAuth retries",
+    "issue_id": "AAO-5",
+    "status": "open",
+    "age_days": 4
+  },
+  {
+    "id": "PR-13",
+    "title": "Charts cleanup",
+    "issue_id": "AAO-3",
+    "status": "open",
+    "age_days": 2
+  }
+]

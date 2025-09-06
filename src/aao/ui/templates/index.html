@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{{ project_name }} · AAO</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>{{ project_name }} · Autonomous Agile Orchestration</h1>
+      <p class="muted">Demo mode — using sample data (no API keys)</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>📣 Standup</h2>
+        <h3>Yesterday</h3>
+        <pre>{{ standup.yesterday | tojson(indent=2) }}</pre>
+        <h3>Today</h3>
+        <pre>{{ standup.today | tojson(indent=2) }}</pre>
+        <h3>Blockers</h3>
+        <pre>{{ standup.blockers | tojson(indent=2) }}</pre>
+        <h3>Team Mood</h3>
+        <pre>{{ standup.team_mood | tojson(indent=2) }}</pre>
+      </div>
+
+      <div class="card">
+        <h2>📈 Metrics</h2>
+        <pre>{{ metrics | tojson(indent=2) }}</pre>
+      </div>
+
+      <div class="card">
+        <h2>🎯 Top Priorities</h2>
+        <ol>
+          {% for p in priorities %}
+          <li>
+            <strong>{{ p.id }}</strong> — {{ p.title }} (SP={{ p.story_points or
+            3 }})
+          </li>
+          {% endfor %}
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>🗺️ Sprint Plan</h2>
+        <p>
+          Capacity: {{ plan.capacity_sp }} SP · Planned: {{ plan.planned_sp }}
+          SP
+        </p>
+        <ul>
+          {% for it in plan["items"] %}
+          <li>
+            {{ it.id }} — {{ it.title }} ({{ it.story_points }} SP) → {{
+            it.assignee }}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>🤖 Agent Notes</h2>
+        <h3>PO</h3>
+        <ul>
+          {% for n in po_notes %}
+          <li>{{ n }}</li>
+          {% endfor %}
+        </ul>
+        <h3>Dev</h3>
+        <ul>
+          {% for n in dev_notes %}
+          <li>{{ n }}</li>
+          {% endfor %}
+        </ul>
+        <h3>QA</h3>
+        <ul>
+          {% for n in qa_notes %}
+          <li>{{ n }}</li>
+          {% endfor %}
+        </ul>
+        <h3>Scrum Master</h3>
+        <ul>
+          {% for n in sm_notes %}
+          <li>{{ n }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <footer class="muted">
+      AAO Demo · No external keys required. Add keys in .env to enable adapters.
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c101",
+    "author": "Asha",
+    "message": "Auth module refactor; fixed token refresh bug",
+    "scope": "auth",
+    "timestamp": "2025-09-05T10:00:00Z"
+  },
+  {
+    "id": "c102",
+    "author": "Ravi",
+    "message": "Feature: export CSV in analytics",
+    "scope": "analytics",
+    "timestamp": "2025-09-05T11:00:00Z"
+  },
+  {
+    "id": "c103",
+    "author": "Asha",
+    "message": "Add retries to OAuth flow",
+    "scope": "auth",
+    "timestamp": "2025-09-06T07:30:00Z"
+  },
+  {
+    "id": "c104",
+    "author": "Priya",
+    "message": "Fix flaky test in payments",
+    "scope": "payments",
+    "timestamp": "2025-09-06T08:00:00Z"
+  },
+  {
+    "id": "c105",
+    "author": "Ravi",
+    "message": "Refactor charts rendering",
+    "scope": "analytics",
+    "timestamp": "2025-09-06T09:15:00Z"
+  }
+]

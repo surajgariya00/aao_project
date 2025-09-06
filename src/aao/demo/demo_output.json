@@ -1,0 +1,175 @@
+{
+  "generated_at": "2025-09-06T07:57:12.426197Z",
+  "standup": {
+    "yesterday": {
+      "Asha": [
+        "Auth module refactor; fixed token refresh bug",
+        "Add retries to OAuth flow"
+      ],
+      "Ravi": [
+        "Feature: export CSV in analytics",
+        "Refactor charts rendering"
+      ],
+      "Priya": [
+        "Fix flaky test in payments"
+      ]
+    },
+    "today": {
+      "Asha": [
+        "Continue auth or pick top backlog item"
+      ],
+      "Ravi": [
+        "Continue analytics or pick top backlog item"
+      ],
+      "Priya": [
+        "Continue payments or pick top backlog item"
+      ]
+    },
+    "blockers": {
+      "Priya": [
+        "AAO-4: Payments webhook timeout"
+      ]
+    },
+    "team_mood": {
+      "score": 0,
+      "status": "neutral"
+    }
+  },
+  "metrics": {
+    "velocity": {
+      "avg_velocity": 3,
+      "by_sprint": {
+        "S-10": 3
+      }
+    },
+    "burndown": {
+      "total_sp": 26,
+      "done_sp": 3,
+      "remaining_sp": 23,
+      "projected_days_left": 3
+    },
+    "wip": {
+      "in_progress_count": 2,
+      "wip_ok": true
+    },
+    "cycle_time_flags": [
+      {
+        "id": "AAO-5",
+        "reason": "Long cycle time (>7d)"
+      }
+    ],
+    "stale_prs": [
+      {
+        "id": "PR-12",
+        "title": "OAuth retries",
+        "age_days": 4
+      }
+    ],
+    "workload_imbalance": {
+      "by_dev": {
+        "Asha": 2,
+        "Ravi": 1,
+        "Priya": 1
+      },
+      "heaviest": [
+        [
+          "Asha",
+          2
+        ],
+        [
+          "Ravi",
+          1
+        ],
+        [
+          "Priya",
+          1
+        ]
+      ]
+    }
+  },
+  "top_priorities": [
+    {
+      "id": "AAO-1",
+      "title": "User cannot reset password",
+      "status": "in_progress",
+      "assignee": "Asha",
+      "labels": [
+        "backend",
+        "critical"
+      ],
+      "story_points": 5,
+      "age_days": 3,
+      "risk": 3,
+      "value": 8,
+      "dependencies": []
+    },
+    {
+      "id": "AAO-3",
+      "title": "Improve analytics charts",
+      "status": "todo",
+      "assignee": "Ravi",
+      "labels": [
+        "frontend"
+      ],
+      "story_points": 3,
+      "age_days": 2,
+      "risk": 2,
+      "value": 7,
+      "dependencies": [
+        "AAO-2"
+      ]
+    },
+    {
+      "id": "AAO-5",
+      "title": "Refactor OAuth flow",
+      "status": "in_progress",
+      "assignee": "Asha",
+      "labels": [
+        "backend"
+      ],
+      "story_points": 5,
+      "age_days": 8,
+      "risk": 3,
+      "value": 7,
+      "dependencies": []
+    },
+    {
+      "id": "AAO-6",
+      "title": "Docs: onboarding guide",
+      "status": "todo",
+      "assignee": "Priya",
+      "labels": [
+        "chore"
+      ],
+      "story_points": 2,
+      "age_days": 1,
+      "risk": 1,
+      "value": 3,
+      "dependencies": []
+    }
+  ],
+  "plan": {
+    "capacity_sp": 10,
+    "planned_sp": 10,
+    "items": [
+      {
+        "id": "AAO-1",
+        "title": "User cannot reset password",
+        "story_points": 5,
+        "assignee": "Asha"
+      },
+      {
+        "id": "AAO-3",
+        "title": "Improve analytics charts",
+        "story_points": 3,
+        "assignee": "Ravi"
+      },
+      {
+        "id": "AAO-6",
+        "title": "Docs: onboarding guide",
+        "story_points": 2,
+        "assignee": "Priya"
+      }
+    ]
+  }
+}

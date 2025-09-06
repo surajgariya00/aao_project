@@ -1,0 +1,22 @@
+[
+  {
+    "author": "Asha",
+    "text": "blocked on webhook signature details from partner",
+    "timestamp": "2025-09-05T12:00:00Z"
+  },
+  {
+    "author": "Ravi",
+    "text": "great job on the export feature!",
+    "timestamp": "2025-09-05T12:30:00Z"
+  },
+  {
+    "author": "Priya",
+    "text": "tests failing intermittently\u2014flaky network mock, a bit stuck",
+    "timestamp": "2025-09-06T06:45:00Z"
+  },
+  {
+    "author": "Asha",
+    "text": "fixed OAuth retries, awesome progress",
+    "timestamp": "2025-09-06T07:40:00Z"
+  }
+]
